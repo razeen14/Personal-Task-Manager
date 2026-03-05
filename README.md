@@ -61,10 +61,13 @@ Update BASE_URL in src/services/api.js for a physical device.
 
 All require: Authorization: Bearer token
 
-POST   /tasks         Create task (body: title, description?)
-GET    /tasks         Get all tasks for current user
-PATCH  /tasks/:id     Update task (body: status?, title?, description?)
-DELETE /tasks/:id     Delete task
+POST   /tasks      --   Create task (body: title, description?)
+
+GET    /tasks       --  Get all tasks for current user
+
+PATCH  /tasks/:id   --  Update task (body: status?, title?, description?)
+
+DELETE /tasks/:id   --  Delete task
 
 ## Trade-offs
 
